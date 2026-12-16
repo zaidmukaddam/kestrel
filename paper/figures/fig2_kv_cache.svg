@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="330" viewBox="0 0 640 330" font-family="&#x27;Funnel Sans&#x27;, -apple-system, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="11">
+<rect width="640" height="330" fill="#ffffff"/>
+<text x="12.0" y="27" font-family="&#x27;Funnel Display&#x27;, &#x27;Funnel Sans&#x27;, -apple-system, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#000000">KV-Cache Footprint at Full 256K Context</text>
+<text x="12.0" y="44" font-size="11" fill="#444444">2:1 SWA (W=1024) + 3:1 GQA + last-loop KV caching reduces 256K memory 8.9x vs Full MHA</text>
+<text x="12.0" y="65" fill="#444444">KV Cache at 256K (GiB)</text>
+<line x1="34.35" x2="624" y1="265.5" y2="265.5" stroke="#8A8A8A" stroke-width="1"/>
+<text x="26.35" y="265.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">0</text>
+<line x1="34.35" x2="624" y1="226.5" y2="226.5" stroke="#00000014" stroke-width="1"/>
+<text x="26.35" y="226.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">5</text>
+<line x1="34.35" x2="624" y1="186.5" y2="186.5" stroke="#00000014" stroke-width="1"/>
+<text x="26.35" y="186.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">10</text>
+<line x1="34.35" x2="624" y1="147.5" y2="147.5" stroke="#00000014" stroke-width="1"/>
+<text x="26.35" y="147.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">15</text>
+<line x1="34.35" x2="624" y1="108.5" y2="108.5" stroke="#00000014" stroke-width="1"/>
+<text x="26.35" y="108.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">20</text>
+<text y="285" text-anchor="middle" font-size="11" fill="#444444"><tspan x="108.06" dy="0">30L Full MHA (12 KV,</tspan><tspan x="108.06" dy="13">BF16)</tspan></text>
+<text y="285" text-anchor="middle" font-size="11" fill="#444444"><tspan x="255.47" dy="0">30L Full GQA (4 KV, BF16)</tspan></text>
+<text y="285" text-anchor="middle" font-size="11" fill="#000000" font-weight="600"><tspan x="402.88" dy="0">Kestrel 2:1 Hybrid</tspan><tspan x="402.88" dy="13">(10F+20S, BF16)</tspan></text>
+<text y="285" text-anchor="middle" font-size="11" fill="#000000" font-weight="600"><tspan x="550.29" dy="0">Kestrel 2:1 Hybrid (FP8 /</tspan><tspan x="550.29" dy="13">Q8 KV)</tspan></text>
+<text x="624" y="320" text-anchor="end" fill="#444444">Attention Architecture (30 Effective Layers)</text>
+<g>
+<path d="M88.06 265L88.06 85.87Q88.06 83.87 90.06 83.87L126.06 83.87Q128.06 83.87 128.06 85.87L128.06 265Z" fill="#C4C4C4"/>
+<path d="M235.47 265L235.47 206.62Q235.47 204.62 237.47 204.62L273.47 204.62Q275.47 204.62 275.47 206.62L275.47 265Z" fill="#C4C4C4"/>
+<path d="M382.88 265L382.88 246.72Q382.88 244.72 384.88 244.72L420.88 244.72Q422.88 244.72 422.88 246.72L422.88 265Z" fill="#0072b2"/>
+<path d="M530.29 265L530.29 256.86Q530.29 254.86 532.29 254.86L568.29 254.86Q570.29 254.86 570.29 256.86L570.29 265Z" fill="#e69f00"/>
+</g>
+<text x="108.06" y="77.87" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">23.04 GiB</text>
+<text x="255.47" y="198.62" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">7.68 GiB</text>
+<text x="402.88" y="238.72" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="600" fill="#000000">2.58 GiB</text>
+<text x="550.29" y="248.86" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="600" fill="#000000">1.29 GiB</text>
+<g>
+</g>
+</svg>

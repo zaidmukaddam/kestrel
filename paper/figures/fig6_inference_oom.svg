@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="330" viewBox="0 0 640 330" font-family="&#x27;Funnel Sans&#x27;, -apple-system, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="11">
+<rect width="640" height="330" fill="#ffffff"/>
+<defs><clipPath id="plot"><rect x="42.7" y="69" width="585.3" height="179.88"/></clipPath></defs>
+<text x="12.0" y="27" font-family="&#x27;Funnel Display&#x27;, &#x27;Funnel Sans&#x27;, -apple-system, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#000000">Long-Context Prefill Peak VRAM: Before vs After Systems Fix</text>
+<text x="12.0" y="44" font-size="11" fill="#444444">Adding @no_grad + FlashAttention full-attn fast path + power-of-2 SWA bucketing cut 128K VRAM ~90x</text>
+<text x="12.0" y="316" font-size="10.12" fill="#444444">Bars start at 0.5, not at 0</text>
+<text x="12.0" y="65" fill="#444444">Peak VRAM (GB) (log)</text>
+<line x1="46.7" x2="624" y1="230.5" y2="230.5" stroke="#00000014" stroke-width="1"/>
+<text x="38.7" y="230.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">1</text>
+<line x1="46.7" x2="624" y1="179.5" y2="179.5" stroke="#00000014" stroke-width="1"/>
+<text x="38.7" y="179.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">10</text>
+<line x1="46.7" x2="624" y1="128.5" y2="128.5" stroke="#00000014" stroke-width="1"/>
+<text x="38.7" y="128.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">100</text>
+<line x1="46.7" x2="624" y1="77.5" y2="77.5" stroke="#00000014" stroke-width="1"/>
+<text x="38.7" y="77.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">1000</text>
+<text y="264.88" text-anchor="middle" font-size="11" fill="#444444"><tspan x="118.86" dy="0">128K Before Fix (eager</tspan><tspan x="118.86" dy="13">OOM)</tspan></text>
+<text y="264.88" text-anchor="middle" font-size="11" fill="#444444"><tspan x="263.19" dy="0">4K After Fix (0.15 s)</tspan></text>
+<text y="264.88" text-anchor="middle" font-size="11" fill="#000000" font-weight="600"><tspan x="407.51" dy="0">128K After Fix (4.69 s)</tspan></text>
+<text y="264.88" text-anchor="middle" font-size="11" fill="#000000" font-weight="600"><tspan x="551.84" dy="0">256K After Fix (~9 s)</tspan></text>
+<text x="624" y="299.88" text-anchor="end" fill="#444444">Inference Configuration</text>
+<g clip-path="url(#plot)">
+<path d="M98.86 245L98.86 84.89Q98.86 82.89 100.86 82.89L136.86 82.89Q138.86 82.89 138.86 84.89L138.86 245Z" fill="#C4C4C4"/>
+<path d="M243.19 245L243.19 234.9Q243.19 232.9 245.19 232.9L281.19 232.9Q283.19 232.9 283.19 234.9L283.19 245Z" fill="#C4C4C4"/>
+<path d="M387.51 245L387.51 184.44Q387.51 182.44 389.51 182.44L425.51 182.44Q427.51 182.44 427.51 184.44L427.51 245Z" fill="#0072b2"/>
+<path d="M531.84 245L531.84 163.92Q531.84 161.92 533.84 161.92L569.84 161.92Q571.84 161.92 571.84 163.92L571.84 245Z" fill="#e69f00"/>
+</g>
+<text x="118.86" y="76.89" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">766.71 GB</text>
+<text x="263.19" y="226.9" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">0.86 GB</text>
+<text x="407.51" y="176.44" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="600" fill="#000000">8.45 GB</text>
+<text x="551.84" y="155.92" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="600" fill="#000000">21.40 GB</text>
+<g>
+</g>
+</svg>

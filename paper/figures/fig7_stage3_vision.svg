@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="360" viewBox="0 0 700 360" font-family="&#x27;Funnel Sans&#x27;, -apple-system, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="11">
+<rect width="700" height="360" fill="#ffffff"/>
+<defs><clipPath id="plot"><rect x="24.18" y="95" width="663.83" height="218.5"/></clipPath></defs>
+<text x="12.0" y="27" font-family="&#x27;Funnel Display&#x27;, &#x27;Funnel Sans&#x27;, -apple-system, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#000000">Stage 3a (Frozen SigLIP 2) vs Stage 3b (Unfrozen End-to-End)</text>
+<text x="12.0" y="44" font-size="11" fill="#444444">Unfreezing SigLIP 2 cut SynthFormula -81%, latexformulas -74%, and snapped OCR out of its frozen stall</text>
+<circle cx="16" cy="63" r="4" fill="#0072b2"/>
+<text x="26" y="67" fill="#000000">img@k4 (11-src mean)</text>
+<circle cx="156" cy="63" r="4" fill="#e69f00"/>
+<text x="166" y="67" fill="#000000">SynthFormulaNet</text>
+<circle cx="268.5" cy="63" r="4" fill="#009e73"/>
+<text x="278.5" y="67" fill="#000000">latexformulas</text>
+<circle cx="370" cy="63" r="4" fill="#cc79a7"/>
+<text x="380" y="67" fill="#000000">SynthChartNet</text>
+<circle cx="471.5" cy="63" r="4" fill="#56b4e9"/>
+<text x="481.5" y="67" fill="#000000">docmatix</text>
+<circle cx="545.5" cy="63" r="4" fill="#d55e00"/>
+<text x="555.5" y="67" fill="#000000">rendered_text (OCR)</text>
+<text x="12.0" y="91" fill="#444444">Validation Loss (nats)</text>
+<line x1="28.18" x2="684" y1="310.5" y2="310.5" stroke="#8A8A8A" stroke-width="1"/>
+<text x="20.18" y="310.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">0</text>
+<line x1="28.18" x2="684" y1="255.5" y2="255.5" stroke="#00000014" stroke-width="1"/>
+<text x="20.18" y="255.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">1</text>
+<line x1="28.18" x2="684" y1="200.5" y2="200.5" stroke="#00000014" stroke-width="1"/>
+<text x="20.18" y="200.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">2</text>
+<line x1="28.18" x2="684" y1="145.5" y2="145.5" stroke="#00000014" stroke-width="1"/>
+<text x="20.18" y="145.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">3</text>
+<text x="28.18" y="327" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">0</text>
+<text x="280.42" y="327" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">1</text>
+<text x="532.66" y="327" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">2</text>
+<text x="684" y="350" text-anchor="end" fill="#444444">Cumulative Stage 3 Tokens (Billions)</text>
+<g clip-path="url(#plot)">
+<path d="M67.8 227.2L107.6 230L147.2 230.4L154.3 230.7L220.4 234.9L286.5 236.7L352.6 237.7L418.6 236.7L484.7 238.6L551.1 238.6L617.2 238.9L658.5 245.1" stroke="#0072b2" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M67.8 276.4L107.6 282.8L147.2 285.6L154.3 285.9L220.4 294.6L286.5 299.5L352.6 301.2L418.6 302L484.7 302.8L551.1 303.3L617.2 304.5L658.5 305" stroke="#e69f00" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M67.8 238.7L107.6 246.7L147.2 251.4L154.3 251.8L220.4 274.3L286.5 284.3L352.6 287.8L418.6 289.4L484.7 291.3L551.1 292.2L617.2 293.9L658.5 294.7" stroke="#009e73" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M67.8 268.5L107.6 272.8L147.2 275.5L154.3 275.8L220.4 279.9L286.5 282.6L352.6 284.6L418.6 286.6L484.7 287.5L551.1 289L617.2 290.8L658.5 295.1" stroke="#cc79a7" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M67.8 214L107.6 215.2L147.2 216.1L154.3 216.2L220.4 216L286.5 216.8L352.6 217.4L418.6 218.1L484.7 218.7L551.1 218.9L617.2 220.1L658.5 221.8" stroke="#56b4e9" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M67.8 129.6L107.6 123L147.2 114.4L154.3 114.5L220.4 121L286.5 121.8L352.6 123.2L418.6 121L484.7 125.4L551.1 124.5L617.2 123.8L658.5 122.9" stroke="#d55e00" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<g fill="#0072b2"><circle cx="67.8" cy="227.2" r="3.5"/><circle cx="107.6" cy="230.0" r="3.5"/><circle cx="147.2" cy="230.4" r="3.5"/><circle cx="154.3" cy="230.7" r="3.5"/><circle cx="220.4" cy="234.9" r="3.5"/><circle cx="286.5" cy="236.7" r="3.5"/><circle cx="352.6" cy="237.7" r="3.5"/><circle cx="418.6" cy="236.7" r="3.5"/><circle cx="484.7" cy="238.6" r="3.5"/><circle cx="551.1" cy="238.6" r="3.5"/><circle cx="617.2" cy="238.9" r="3.5"/><circle cx="658.5" cy="245.1" r="3.5"/></g>
+<g fill="#e69f00"><circle cx="67.8" cy="276.4" r="3.5"/><circle cx="107.6" cy="282.8" r="3.5"/><circle cx="147.2" cy="285.6" r="3.5"/><circle cx="154.3" cy="285.9" r="3.5"/><circle cx="220.4" cy="294.6" r="3.5"/><circle cx="286.5" cy="299.5" r="3.5"/><circle cx="352.6" cy="301.2" r="3.5"/><circle cx="418.6" cy="302.0" r="3.5"/><circle cx="484.7" cy="302.8" r="3.5"/><circle cx="551.1" cy="303.3" r="3.5"/><circle cx="617.2" cy="304.5" r="3.5"/><circle cx="658.5" cy="305.0" r="3.5"/></g>
+<g fill="#009e73"><circle cx="67.8" cy="238.7" r="3.5"/><circle cx="107.6" cy="246.7" r="3.5"/><circle cx="147.2" cy="251.4" r="3.5"/><circle cx="154.3" cy="251.8" r="3.5"/><circle cx="220.4" cy="274.3" r="3.5"/><circle cx="286.5" cy="284.3" r="3.5"/><circle cx="352.6" cy="287.8" r="3.5"/><circle cx="418.6" cy="289.4" r="3.5"/><circle cx="484.7" cy="291.3" r="3.5"/><circle cx="551.1" cy="292.2" r="3.5"/><circle cx="617.2" cy="293.9" r="3.5"/><circle cx="658.5" cy="294.7" r="3.5"/></g>
+<g fill="#cc79a7"><circle cx="67.8" cy="268.5" r="3.5"/><circle cx="107.6" cy="272.8" r="3.5"/><circle cx="147.2" cy="275.5" r="3.5"/><circle cx="154.3" cy="275.8" r="3.5"/><circle cx="220.4" cy="279.9" r="3.5"/><circle cx="286.5" cy="282.6" r="3.5"/><circle cx="352.6" cy="284.6" r="3.5"/><circle cx="418.6" cy="286.6" r="3.5"/><circle cx="484.7" cy="287.5" r="3.5"/><circle cx="551.1" cy="289.0" r="3.5"/><circle cx="617.2" cy="290.8" r="3.5"/><circle cx="658.5" cy="295.1" r="3.5"/></g>
+<g fill="#56b4e9"><circle cx="67.8" cy="214.0" r="3.5"/><circle cx="107.6" cy="215.2" r="3.5"/><circle cx="147.2" cy="216.1" r="3.5"/><circle cx="154.3" cy="216.2" r="3.5"/><circle cx="220.4" cy="216.0" r="3.5"/><circle cx="286.5" cy="216.8" r="3.5"/><circle cx="352.6" cy="217.4" r="3.5"/><circle cx="418.6" cy="218.1" r="3.5"/><circle cx="484.7" cy="218.7" r="3.5"/><circle cx="551.1" cy="218.9" r="3.5"/><circle cx="617.2" cy="220.1" r="3.5"/><circle cx="658.5" cy="221.8" r="3.5"/></g>
+<g fill="#d55e00"><circle cx="67.8" cy="129.6" r="3.5"/><circle cx="107.6" cy="123.0" r="3.5"/><circle cx="147.2" cy="114.4" r="3.5"/><circle cx="154.3" cy="114.5" r="3.5"/><circle cx="220.4" cy="121.0" r="3.5"/><circle cx="286.5" cy="121.8" r="3.5"/><circle cx="352.6" cy="123.2" r="3.5"/><circle cx="418.6" cy="121.0" r="3.5"/><circle cx="484.7" cy="125.4" r="3.5"/><circle cx="551.1" cy="124.5" r="3.5"/><circle cx="617.2" cy="123.8" r="3.5"/><circle cx="658.5" cy="122.9" r="3.5"/></g>
+</g>
+<line x1="154.5" x2="154.5" y1="99" y2="309.5" stroke="#444444" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="159.5" y="110" fill="#444444" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke">Unfreeze SigLIP 2 (3b start)</text>
+<line x1="532.5" x2="532.5" y1="99" y2="309.5" stroke="#444444" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="537.5" y="110" fill="#444444" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke">WSD cooldown</text>
+<circle cx="658.5" cy="122.9" r="3" fill="#d55e00" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="658.5" cy="221.8" r="3" fill="#56b4e9" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="658.5" cy="245.1" r="3" fill="#0072b2" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="658.5" cy="294.7" r="3" fill="#009e73" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="658.5" cy="295.1" r="3" fill="#cc79a7" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="658.5" cy="305.0" r="3" fill="#e69f00" stroke="#ffffff" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,32 @@
+{
+  "ckpt": "/content/kestrel_work/M4_108M_kestrel_soup/ckpt.pt",
+  "k": 4,
+  "full_splits": true,
+  "timestamp": "2026-12-08 10:28:48 UTC",
+  "vqa": {
+    "docvqa": {
+      "acc": 14.21,
+      "correct": 760,
+      "n": 5349,
+      "secs": 2136.2
+    },
+    "chartqa": {
+      "acc": 33.6,
+      "correct": 840,
+      "n": 2500,
+      "secs": 658.3
+    },
+    "ocrbench": {
+      "acc": 15.6,
+      "correct": 156,
+      "n": 1000,
+      "secs": 512.9
+    },
+    "ai2d": {
+      "acc": 36.69,
+      "correct": 1133,
+      "n": 3088,
+      "secs": 571.2
+    }
+  }
+}

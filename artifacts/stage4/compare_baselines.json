@@ -1,0 +1,163 @@
+{
+  "timestamp": "2026-12-07 19:50:49 UTC",
+  "task_counts": {
+    "hellaswag": 10042,
+    "arc_easy": 2376,
+    "arc_challenge": 1172,
+    "winogrande": 1267,
+    "openbookqa": 500,
+    "boolq": 3270,
+    "commonsense_qa": 1221,
+    "mmlu": 14042
+  },
+  "text_models": [
+    {
+      "name": "Kestrel (ours)",
+      "repo": "/workspace/runs/M4_108M_stage4b_anyres/ckpt.pt",
+      "params_m": 107.8,
+      "vlm_params_m": 203.6,
+      "train_tokens_b": 23.9,
+      "ctx": "256K",
+      "hellaswag": 36.16,
+      "arc_easy": 50.76,
+      "arc_challenge": 27.99,
+      "winogrande": 51.22,
+      "openbookqa": 29.0,
+      "boolq": 58.93,
+      "commonsense_qa": 31.94,
+      "mmlu": 27.87,
+      "avg": 39.23,
+      "secs": 155.6
+    },
+    {
+      "name": "GPT-2 Small",
+      "repo": "openai-community/gpt2",
+      "params_m": 124,
+      "train_tokens_b": 40,
+      "ctx": "1K",
+      "hellaswag": 31.5,
+      "arc_easy": 40.11,
+      "arc_challenge": 22.78,
+      "winogrande": 53.99,
+      "openbookqa": 25.6,
+      "boolq": 49.94,
+      "commonsense_qa": 31.12,
+      "mmlu": 26.56,
+      "avg": 35.2,
+      "secs": 147.8
+    },
+    {
+      "name": "Pythia-160M",
+      "repo": "EleutherAI/pythia-160m",
+      "params_m": 160,
+      "train_tokens_b": 300,
+      "ctx": "2K",
+      "hellaswag": 30.39,
+      "arc_easy": 37.67,
+      "arc_challenge": 22.78,
+      "winogrande": 50.04,
+      "openbookqa": 24.2,
+      "boolq": 44.13,
+      "commonsense_qa": 29.81,
+      "mmlu": 26.46,
+      "avg": 33.19,
+      "secs": 92.7
+    },
+    {
+      "name": "SmolLM2-135M",
+      "repo": "HuggingFaceTB/SmolLM2-135M",
+      "params_m": 135,
+      "train_tokens_b": 2000,
+      "ctx": "8K",
+      "hellaswag": 43.2,
+      "arc_easy": 59.68,
+      "arc_challenge": 29.18,
+      "winogrande": 52.09,
+      "openbookqa": 32.4,
+      "boolq": 60.18,
+      "commonsense_qa": 36.94,
+      "mmlu": 31.24,
+      "avg": 43.11,
+      "secs": 115.9
+    },
+    {
+      "name": "SmolLM2-360M",
+      "repo": "HuggingFaceTB/SmolLM2-360M",
+      "params_m": 360,
+      "train_tokens_b": 4000,
+      "ctx": "8K",
+      "hellaswag": 56.32,
+      "arc_easy": 69.28,
+      "arc_challenge": 38.4,
+      "winogrande": 58.09,
+      "openbookqa": 35.6,
+      "boolq": 61.38,
+      "commonsense_qa": 45.05,
+      "mmlu": 34.9,
+      "avg": 49.88,
+      "secs": 166.1
+    },
+    {
+      "name": "Qwen3-0.6B",
+      "repo": "Qwen/Qwen3-0.6B",
+      "params_m": 600,
+      "train_tokens_b": 36000,
+      "ctx": "32K",
+      "hellaswag": 47.25,
+      "arc_easy": 56.78,
+      "arc_challenge": 34.56,
+      "winogrande": 55.49,
+      "openbookqa": 32.8,
+      "boolq": 63.21,
+      "commonsense_qa": 40.54,
+      "mmlu": 31.16,
+      "avg": 45.22,
+      "secs": 222.5
+    },
+    {
+      "name": "SmolLM3-3B",
+      "repo": "HuggingFaceTB/SmolLM3-3B",
+      "params_m": 3000,
+      "train_tokens_b": 11000,
+      "ctx": "128K",
+      "hellaswag": 75.83,
+      "arc_easy": 77.99,
+      "arc_challenge": 54.18,
+      "winogrande": 66.77,
+      "openbookqa": 47.2,
+      "boolq": 82.69,
+      "commonsense_qa": 58.07,
+      "mmlu": 41.43,
+      "avg": 63.02,
+      "secs": 564.5
+    }
+  ],
+  "vlm_peers": {
+    "HuggingFaceTB/SmolVLM-256M-Instruct": {
+      "docvqa": {
+        "acc": 64.61,
+        "correct": 3456,
+        "n": 5349,
+        "secs": 1337.6
+      },
+      "chartqa": {
+        "acc": 42.72,
+        "correct": 1068,
+        "n": 2500,
+        "secs": 419.8
+      },
+      "ocrbench": {
+        "acc": 59.0,
+        "correct": 590,
+        "n": 1000,
+        "secs": 145.0
+      },
+      "ai2d": {
+        "acc": 47.73,
+        "correct": 1474,
+        "n": 3088,
+        "secs": 501.9
+      }
+    }
+  }
+}

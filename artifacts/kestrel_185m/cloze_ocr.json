@@ -1,0 +1,34 @@
+{
+  "timestamp": "2026-12-09 11:15:08 UTC",
+  "task_counts": {
+    "hellaswag": 10042,
+    "arc_easy": 2376,
+    "arc_challenge": 1172,
+    "winogrande": 1267,
+    "openbookqa": 500,
+    "boolq": 3270,
+    "commonsense_qa": 1221,
+    "mmlu": 14042
+  },
+  "text_models": [
+    {
+      "name": "Kestrel (ours)",
+      "repo": "/workspace/kestrel_v2/phase5_ocr_polish/ckpt.pt",
+      "params_m": 107.8,
+      "vlm_params_m": 203.6,
+      "train_tokens_b": 23.9,
+      "ctx": "256K",
+      "hellaswag": 39.0,
+      "arc_easy": 56.27,
+      "arc_challenge": 30.8,
+      "winogrande": 50.04,
+      "openbookqa": 33.8,
+      "boolq": 55.5,
+      "commonsense_qa": 37.92,
+      "mmlu": 28.81,
+      "avg": 41.52,
+      "secs": 188.3
+    }
+  ],
+  "vlm_peers": {}
+}

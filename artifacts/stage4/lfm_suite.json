@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-12-08 03:31:47 UTC",
+  "device": "mps",
+  "full_splits": true,
+  "models": {
+    "Kestrel (ours)": {
+      "gpqa_diamond": {
+        "acc": 25.25,
+        "correct": 50,
+        "n": 198,
+        "secs": 6.9
+      },
+      "mmlu_pro": {
+        "acc": 11.35,
+        "correct": 1366,
+        "n": 12032,
+        "secs": 329.4
+      }
+    },
+    "LiquidAI/LFM2.5-230M": {
+      "gpqa_diamond": {
+        "acc": 27.27,
+        "correct": 54,
+        "n": 198,
+        "secs": 16.7
+      },
+      "mmlu_pro": {
+        "acc": 11.88,
+        "correct": 1429,
+        "n": 12032,
+        "secs": 235.0
+      }
+    }
+  }
+}

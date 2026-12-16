@@ -1,0 +1,33 @@
+{
+  "timestamp": "2026-12-10 00:20:28 UTC",
+  "task_counts": {
+    "hellaswag": 10042,
+    "arc_easy": 2376,
+    "arc_challenge": 1172,
+    "winogrande": 1267,
+    "openbookqa": 500,
+    "boolq": 3270,
+    "commonsense_qa": 1221,
+    "mmlu": 14042
+  },
+  "text_models": [
+    {
+      "name": "Kestrel-v2-145M (Gate 1, 1.31B)",
+      "repo": "/workspace/kestrel_v2_gate1/runs/v2_145m_gate1/milestones/ckpt_1.31B.pt",
+      "params_m": 146.6,
+      "train_tokens_b": 1.31,
+      "ctx": "4K",
+      "hellaswag": 29.31,
+      "arc_easy": 41.37,
+      "arc_challenge": 23.63,
+      "winogrande": 50.75,
+      "openbookqa": 28.0,
+      "boolq": 61.41,
+      "commonsense_qa": 28.34,
+      "mmlu": 26.21,
+      "avg": 36.13,
+      "secs": 112.9
+    }
+  ],
+  "vlm_peers": {}
+}

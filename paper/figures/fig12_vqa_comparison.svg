@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="380" viewBox="0 0 780 380" font-family="&#x27;Funnel Sans&#x27;, -apple-system, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="11">
+<rect width="780" height="380" fill="#ffffff"/>
+<defs><clipPath id="plot"><rect x="30.35" y="95" width="737.65" height="237"/></clipPath></defs>
+<text x="12.0" y="27" font-family="&#x27;Funnel Display&#x27;, &#x27;Funnel Sans&#x27;, -apple-system, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#000000">Full-Split Multimodal VQA: Kestrel (4b, 4d, 50/50 Soup) vs SmolVLM-256M</text>
+<text x="12.0" y="44" font-size="11" fill="#444444">4b wins AI2D (+3.82 pts); 6-tile 4c/4d lifts ChartQA/OCRBench/DocVQA 2.3x-3.0x; Soup rebounds AI2D</text>
+<circle cx="16" cy="63" r="4" fill="#0072b2"/>
+<text x="26" y="67" fill="#000000">Kestrel 4b (tiles=4)</text>
+<circle cx="156" cy="63" r="4" fill="#e69f00"/>
+<text x="166" y="67" fill="#000000">Kestrel 4d (tiles=6, SWE)</text>
+<circle cx="323.5" cy="63" r="4" fill="#009e73"/>
+<text x="333.5" y="67" fill="#000000">Kestrel 50/50 Soup</text>
+<circle cx="452.5" cy="63" r="4" fill="#cc79a7"/>
+<text x="462.5" y="67" fill="#000000">SmolVLM-256M-Instruct</text>
+<text x="12.0" y="91" fill="#444444">Accuracy (%)</text>
+<line x1="34.35" x2="764" y1="328.5" y2="328.5" stroke="#8A8A8A" stroke-width="1"/>
+<text x="26.35" y="328.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">0</text>
+<line x1="34.35" x2="764" y1="266.5" y2="266.5" stroke="#00000014" stroke-width="1"/>
+<text x="26.35" y="266.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">20</text>
+<line x1="34.35" x2="764" y1="204.5" y2="204.5" stroke="#00000014" stroke-width="1"/>
+<text x="26.35" y="204.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">40</text>
+<line x1="34.35" x2="764" y1="142.5" y2="142.5" stroke="#00000014" stroke-width="1"/>
+<text x="26.35" y="142.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">60</text>
+<text y="348" text-anchor="middle" font-size="11" fill="#444444"><tspan x="125.56" dy="0">AI2D (3,088)</tspan></text>
+<text y="348" text-anchor="middle" font-size="11" fill="#444444"><tspan x="307.97" dy="0">ChartQA (2,500)</tspan></text>
+<text y="348" text-anchor="middle" font-size="11" fill="#444444"><tspan x="490.38" dy="0">OCRBench (1,000)</tspan></text>
+<text y="348" text-anchor="middle" font-size="11" fill="#444444"><tspan x="672.79" dy="0">DocVQA (5,349)</tspan></text>
+<text x="764" y="370" text-anchor="end" fill="#444444">Official Full VQA Split (11,937 Items Total)</text>
+<g clip-path="url(#plot)">
+<path d="M67.18 328L67.18 170.47Q67.18 168.47 69.18 168.47L92.87 168.47Q94.87 168.47 94.87 170.47L94.87 328Z" fill="#0072b2"/>
+<path d="M249.6 328L249.6 280.73Q249.6 278.73 251.6 278.73L275.28 278.73Q277.28 278.73 277.28 280.73L277.28 328Z" fill="#0072b2"/>
+<path d="M432.01 328L432.01 310.5Q432.01 308.5 434.01 308.5L457.7 308.5Q459.7 308.5 459.7 310.5L459.7 328Z" fill="#0072b2"/>
+<path d="M614.42 328L614.42 313.57Q614.42 311.57 616.42 311.57L640.11 311.57Q642.11 311.57 642.11 313.57L642.11 328Z" fill="#0072b2"/>
+<path d="M96.37 328L96.37 236.61Q96.37 234.61 98.37 234.61L122.06 234.61Q124.06 234.61 124.06 236.61L124.06 328Z" fill="#e69f00"/>
+<path d="M278.78 328L278.78 216.86Q278.78 214.86 280.78 214.86L304.47 214.86Q306.47 214.86 306.47 216.86L306.47 328Z" fill="#e69f00"/>
+<path d="M461.2 328L461.2 271.82Q461.2 269.82 463.2 269.82L486.88 269.82Q488.88 269.82 488.88 271.82L488.88 328Z" fill="#e69f00"/>
+<path d="M643.61 328L643.61 281.29Q643.61 279.29 645.61 279.29L669.29 279.29Q671.29 279.29 671.29 281.29L671.29 328Z" fill="#e69f00"/>
+<path d="M125.56 328L125.56 216.46Q125.56 214.46 127.56 214.46L151.24 214.46Q153.24 214.46 153.24 216.46L153.24 328Z" fill="#009e73"/>
+<path d="M307.97 328L307.97 226.02Q307.97 224.02 309.97 224.02L333.65 224.02Q335.65 224.02 335.65 226.02L335.65 328Z" fill="#009e73"/>
+<path d="M490.38 328L490.38 281.72Q490.38 279.72 492.38 279.72L516.07 279.72Q518.07 279.72 518.07 281.72L518.07 328Z" fill="#009e73"/>
+<path d="M672.79 328L672.79 286.03Q672.79 284.03 674.79 284.03L698.48 284.03Q700.48 284.03 700.48 286.03L700.48 328Z" fill="#009e73"/>
+<path d="M154.74 328L154.74 182.3Q154.74 180.3 156.74 180.3L180.43 180.3Q182.43 180.3 182.43 182.3L182.43 328Z" fill="#cc79a7"/>
+<path d="M337.15 328L337.15 197.8Q337.15 195.8 339.15 195.8L362.84 195.8Q364.84 195.8 364.84 197.8L364.84 328Z" fill="#cc79a7"/>
+<path d="M519.57 328L519.57 147.42Q519.57 145.42 521.57 145.42L545.25 145.42Q547.25 145.42 547.25 147.42L547.25 328Z" fill="#cc79a7"/>
+<path d="M701.98 328L701.98 130.06Q701.98 128.06 703.98 128.06L727.67 128.06Q729.67 128.06 729.67 130.06L729.67 328Z" fill="#cc79a7"/>
+</g>
+<text x="81.03" y="162.47" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">51.5%</text>
+<text x="263.44" y="272.73" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">15.9%</text>
+<text x="445.85" y="302.5" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">6.3%</text>
+<text x="628.26" y="305.57" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">5.3%</text>
+<text x="110.21" y="228.61" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">30.2%</text>
+<text x="292.63" y="208.86" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">36.6%</text>
+<text x="475.04" y="263.82" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">18.8%</text>
+<text x="657.45" y="273.29" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">15.7%</text>
+<text x="139.4" y="208.46" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">36.7%</text>
+<text x="321.81" y="218.02" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">33.6%</text>
+<text x="504.22" y="273.72" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">15.6%</text>
+<text x="686.64" y="278.03" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">14.2%</text>
+<text x="168.59" y="174.3" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">47.7%</text>
+<text x="351" y="189.8" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">42.7%</text>
+<text x="533.41" y="139.42" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">59.0%</text>
+<text x="715.82" y="122.06" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">64.6%</text>
+<g>
+</g>
+</svg>

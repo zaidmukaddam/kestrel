@@ -1,0 +1,152 @@
+{
+ "helmet_json_kv.131072@k4": {
+  "score": 0.0,
+  "n": 15,
+  "secs": 72
+ },
+ "helmet_json_kv.16384@k4": {
+  "score": 0.0,
+  "n": 15,
+  "secs": 12
+ },
+ "helmet_json_kv.262144@k4": {
+  "score": 0.0,
+  "n": 15,
+  "secs": 134
+ },
+ "helmet_json_kv.4096@k4": {
+  "score": 0.0,
+  "n": 15,
+  "secs": 9
+ },
+ "helmet_json_kv.65536@k4": {
+  "score": 0.0,
+  "n": 15,
+  "secs": 26
+ },
+ "ruler_niah_multikey_1.131072@k4": {
+  "score": 0.0,
+  "n": 15,
+  "secs": 61
+ },
+ "ruler_niah_multikey_1.16384@k4": {
+  "score": 0.0,
+  "n": 15,
+  "secs": 9
+ },
+ "ruler_niah_multikey_1.262144@k4": {
+  "score": 0.0,
+  "n": 15,
+  "secs": 143
+ },
+ "ruler_niah_multikey_1.4096@k4": {
+  "score": 0.0,
+  "n": 15,
+  "secs": 7
+ },
+ "ruler_niah_multikey_1.65536@k4": {
+  "score": 6.67,
+  "n": 15,
+  "secs": 28
+ },
+ "ruler_niah_single_1.131072@k4": {
+  "score": 20.0,
+  "n": 15,
+  "secs": 61
+ },
+ "ruler_niah_single_1.16384@k4": {
+  "score": 6.67,
+  "n": 15,
+  "secs": 9
+ },
+ "ruler_niah_single_1.262144@k4": {
+  "score": 0.0,
+  "n": 15,
+  "secs": 142
+ },
+ "ruler_niah_single_1.4096@k4": {
+  "score": 13.33,
+  "n": 15,
+  "secs": 7
+ },
+ "ruler_niah_single_1.65536@k4": {
+  "score": 66.67,
+  "n": 15,
+  "secs": 27
+ },
+ "ruler_niah_single_2.131072@k4": {
+  "score": 0.0,
+  "n": 15,
+  "secs": 61
+ },
+ "ruler_niah_single_2.16384@k4": {
+  "score": 6.67,
+  "n": 15,
+  "secs": 9
+ },
+ "ruler_niah_single_2.262144@k4": {
+  "score": 0.0,
+  "n": 15,
+  "secs": 143
+ },
+ "ruler_niah_single_2.4096@k4": {
+  "score": 20.0,
+  "n": 15,
+  "secs": 7
+ },
+ "ruler_niah_single_2.65536@k4": {
+  "score": 6.67,
+  "n": 15,
+  "secs": 28
+ },
+ "ruler_niah_single_3.131072@k4": {
+  "score": 0.0,
+  "n": 15,
+  "secs": 61
+ },
+ "ruler_niah_single_3.16384@k4": {
+  "score": 0.0,
+  "n": 15,
+  "secs": 9
+ },
+ "ruler_niah_single_3.262144@k4": {
+  "score": 0.0,
+  "n": 15,
+  "secs": 143
+ },
+ "ruler_niah_single_3.4096@k4": {
+  "score": 0.0,
+  "n": 15,
+  "secs": 7
+ },
+ "ruler_niah_single_3.65536@k4": {
+  "score": 0.0,
+  "n": 15,
+  "secs": 28
+ },
+ "ruler_vt.131072@k4": {
+  "score": 0.0,
+  "n": 15,
+  "secs": 59
+ },
+ "ruler_vt.16384@k4": {
+  "score": 0.0,
+  "n": 15,
+  "secs": 8
+ },
+ "ruler_vt.262144@k4": {
+  "score": 0.0,
+  "n": 15,
+  "secs": 138
+ },
+ "ruler_vt.4096@k4": {
+  "score": 0.0,
+  "n": 15,
+  "secs": 6
+ },
+ "ruler_vt.65536@k4": {
+  "score": 0.0,
+  "n": 15,
+  "secs": 26
+ }
+}

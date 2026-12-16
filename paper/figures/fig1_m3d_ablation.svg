@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="406" viewBox="0 0 860 406" font-family="&#x27;Funnel Sans&#x27;, -apple-system, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="11">
+<rect width="860" height="406" fill="#ffffff"/>
+<text x="12" y="30" font-family="&#x27;Funnel Display&#x27;, &#x27;Funnel Sans&#x27;, -apple-system, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#000000">M3d Looped-Depth Ablation (41.4M Unique Params, 2B Tokens)</text>
+<svg xmlns="http://www.w3.org/2000/svg" x="0" y="36" width="430" height="370" viewBox="0 0 430 370" font-family="&#x27;Funnel Sans&#x27;, -apple-system, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="11">
+<rect width="430" height="370" fill="#ffffff"/>
+<defs><clipPath id="plot-0"><rect x="42.7" y="115" width="375.3" height="208.5"/></clipPath></defs>
+<text x="12.0" y="27" font-family="&#x27;Funnel Display&#x27;, &#x27;Funnel Sans&#x27;, -apple-system, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#000000">A. Validation Loss vs Parameter Budget</text>
+<text x="12.0" y="44" font-size="11" fill="#444444">P_fixed4 closes 62.4% of gap to 72.2M ceiling</text>
+<circle cx="16" cy="63" r="4" fill="#0072b2"/>
+<text x="26" y="67" fill="#000000">B_unsh8 (8L floor)</text>
+<circle cx="145" cy="63" r="4" fill="#e69f00"/>
+<text x="155" y="67" fill="#000000">Q_k4mix (elastic)</text>
+<circle cx="268.5" cy="63" r="4" fill="#009e73"/>
+<text x="278.5" y="67" fill="#000000">N_depth_k4mix</text>
+<circle cx="16" cy="83" r="4" fill="#cc79a7"/>
+<text x="26" y="87" fill="#000000">Q_k4mix_lr3e3</text>
+<circle cx="117.5" cy="83" r="4" fill="#56b4e9"/>
+<text x="127.5" y="87" fill="#000000">P_fixed4 (winner)</text>
+<circle cx="241" cy="83" r="4" fill="#d55e00"/>
+<text x="251" y="87" fill="#000000">D_unsh18 (18L ceiling)</text>
+<text x="12.0" y="111" fill="#444444">Val Loss @ k=4 (lower is better)</text>
+<line x1="46.7" x2="414" y1="309.5" y2="309.5" stroke="#00000014" stroke-width="1"/>
+<text x="38.7" y="309.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">2.6</text>
+<line x1="46.7" x2="414" y1="259.5" y2="259.5" stroke="#00000014" stroke-width="1"/>
+<text x="38.7" y="259.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">2.65</text>
+<line x1="46.7" x2="414" y1="209.5" y2="209.5" stroke="#00000014" stroke-width="1"/>
+<text x="38.7" y="209.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">2.7</text>
+<line x1="46.7" x2="414" y1="159.5" y2="159.5" stroke="#00000014" stroke-width="1"/>
+<text x="38.7" y="159.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">2.75</text>
+<line x1="89.5" x2="89.5" y1="119" y2="319.5" stroke="#00000014" stroke-width="1"/>
+<text x="89.41" y="337" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">40</text>
+<line x1="260.5" x2="260.5" y1="119" y2="319.5" stroke="#00000014" stroke-width="1"/>
+<text x="260.25" y="337" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">60</text>
+<text x="414" y="360" text-anchor="end" fill="#444444">Unique Parameters (M)</text>
+<g clip-path="url(#plot-0)">
+<g fill="#0072b2" fill-opacity="0.85">
+<circle cx="101.4" cy="147.7" r="2.5"/>
+</g>
+<g fill="#e69f00" fill-opacity="0.85">
+<circle cx="101.4" cy="208.9" r="2.5"/>
+</g>
+<g fill="#009e73" fill-opacity="0.85">
+<circle cx="101.4" cy="215.0" r="2.5"/>
+</g>
+<g fill="#cc79a7" fill-opacity="0.85">
+<circle cx="101.4" cy="216.2" r="2.5"/>
+</g>
+<g fill="#56b4e9" fill-opacity="0.85">
+<circle cx="101.4" cy="237.5" r="2.5"/>
+</g>
+<g fill="#d55e00" fill-opacity="0.85">
+<circle cx="364.5" cy="291.7" r="2.5"/>
+</g>
+</g>
+<line x1="46.7" x2="414" y1="148.5" y2="148.5" stroke="#444444" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="50.7" y="143.5" fill="#444444" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke">41.4M unshared floor (2.761)</text>
+<line x1="46.7" x2="414" y1="292.5" y2="292.5" stroke="#444444" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="50.7" y="287.5" fill="#444444" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke">72.2M unshared ceiling (2.618)</text>
+<text x="109.37" y="237.5" text-anchor="start" dominant-baseline="central" font-size="11" fill="#56b4e9">P_fixed4 (2.672)</text>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" x="430" y="36" width="430" height="370" viewBox="0 0 430 370" font-family="&#x27;Funnel Sans&#x27;, -apple-system, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="11">
+<rect width="430" height="370" fill="#ffffff"/>
+<defs><clipPath id="plot-1"><rect x="30.35" y="69" width="387.65" height="219.88"/></clipPath></defs>
+<text x="12.0" y="27" font-family="&#x27;Funnel Display&#x27;, &#x27;Funnel Sans&#x27;, -apple-system, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#000000">B. 8-Task Downstream Benchmark</text>
+<text x="12.0" y="44" font-size="11" fill="#444444">Within 0.15 pts of 74% larger D_unsh18</text>
+<text x="12.0" y="356" font-size="10.12" fill="#444444">Bars start at 32, not at 0</text>
+<text x="12.0" y="65" fill="#444444">8-Task Bench avg@k4 (%)</text>
+<line x1="34.35" x2="414" y1="285.5" y2="285.5" stroke="#00000014" stroke-width="1"/>
+<text x="26.35" y="285.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">32</text>
+<line x1="34.35" x2="414" y1="238.5" y2="238.5" stroke="#00000014" stroke-width="1"/>
+<text x="26.35" y="238.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">33</text>
+<line x1="34.35" x2="414" y1="191.5" y2="191.5" stroke="#00000014" stroke-width="1"/>
+<text x="26.35" y="191.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">34</text>
+<line x1="34.35" x2="414" y1="144.5" y2="144.5" stroke="#00000014" stroke-width="1"/>
+<text x="26.35" y="144.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">35</text>
+<line x1="34.35" x2="414" y1="97.5" y2="97.5" stroke="#00000014" stroke-width="1"/>
+<text x="26.35" y="97.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">36</text>
+<text y="304.88" text-anchor="middle" font-size="11" fill="#444444"><tspan x="65.99" dy="0">Q_k4mix</tspan></text>
+<text y="304.88" text-anchor="middle" font-size="11" fill="#444444"><tspan x="129.26" dy="0">N_depth</tspan></text>
+<text y="304.88" text-anchor="middle" font-size="11" fill="#444444"><tspan x="192.54" dy="0">B_unsh8</tspan><tspan x="192.54" dy="13">(41.4M)</tspan></text>
+<text y="304.88" text-anchor="middle" font-size="11" fill="#444444"><tspan x="255.81" dy="0">Q_lr3e3</tspan></text>
+<text y="304.88" text-anchor="middle" font-size="11" fill="#000000" font-weight="600"><tspan x="319.09" dy="0">P_fixed4</tspan><tspan x="319.09" dy="13">(41.4M)</tspan></text>
+<text y="304.88" text-anchor="middle" font-size="11" fill="#444444"><tspan x="382.36" dy="0">D_unsh18</tspan><tspan x="382.36" dy="13">(72.2M)</tspan></text>
+<text x="414" y="339.88" text-anchor="end" fill="#444444">Ablation Arm (2B Tokens Each)</text>
+<g clip-path="url(#plot-1)">
+<path d="M45.99 285L45.99 223.32Q45.99 221.32 47.99 221.32L83.99 221.32Q85.99 221.32 85.99 223.32L85.99 285Z" fill="#C4C4C4"/>
+<path d="M109.26 285L109.26 193.65Q109.26 191.65 111.26 191.65L147.26 191.65Q149.26 191.65 149.26 193.65L149.26 285Z" fill="#C4C4C4"/>
+<path d="M172.54 285L172.54 177.17Q172.54 175.17 174.54 175.17L210.54 175.17Q212.54 175.17 212.54 177.17L212.54 285Z" fill="#C4C4C4"/>
+<path d="M235.81 285L235.81 166.81Q235.81 164.81 237.81 164.81L273.81 164.81Q275.81 164.81 275.81 166.81L275.81 285Z" fill="#C4C4C4"/>
+<path d="M299.09 285L299.09 118.32Q299.09 116.32 301.09 116.32L337.09 116.32Q339.09 116.32 339.09 118.32L339.09 285Z" fill="#0072b2"/>
+<path d="M362.36 285L362.36 111.26Q362.36 109.26 364.36 109.26L400.36 109.26Q402.36 109.26 402.36 111.26L402.36 285Z" fill="#C4C4C4"/>
+</g>
+<text x="65.99" y="215.32" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">33.35%</text>
+<text x="129.26" y="185.65" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">33.98%</text>
+<text x="192.54" y="169.17" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">34.33%</text>
+<text x="255.81" y="158.81" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">34.55%</text>
+<text x="319.09" y="110.32" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="600" fill="#000000">35.58%</text>
+<text x="382.36" y="103.26" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">35.73%</text>
+<g>
+</g>
+</svg>
+</svg>

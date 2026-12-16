@@ -1,0 +1,11 @@
+{
+  "hellaswag@k4": 39.38,
+  "arc_easy@k4": 54.17,
+  "arc_challenge@k4": 29.52,
+  "winogrande@k4": 51.38,
+  "openbookqa@k4": 33.0,
+  "boolq@k4": 57.49,
+  "commonsense_qa@k4": 35.54,
+  "mmlu@k4": 29.03,
+  "avg@k4": 41.19
+}

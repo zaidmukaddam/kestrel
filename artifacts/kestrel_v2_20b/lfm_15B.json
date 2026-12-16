@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-12-13 22:40:30 UTC",
+  "device": "cuda",
+  "full_splits": true,
+  "models": {
+    "Kestrel (ours)": {
+      "mmlu_pro": {
+        "acc": 11.25,
+        "correct": 1353,
+        "n": 12032,
+        "secs": 18.1
+      }
+    }
+  }
+}

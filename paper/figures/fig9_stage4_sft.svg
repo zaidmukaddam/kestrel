@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="360" viewBox="0 0 700 360" font-family="&#x27;Funnel Sans&#x27;, -apple-system, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="11">
+<rect width="700" height="360" fill="#ffffff"/>
+<defs><clipPath id="plot"><rect x="36.53" y="95" width="651.48" height="218.5"/></clipPath></defs>
+<text x="12.0" y="27" font-family="&#x27;Funnel Display&#x27;, &#x27;Funnel Sans&#x27;, -apple-system, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#000000">Stage 4a Hybrid SFT + Stage 4b AnyRes Multi-Tile Vision</text>
+<text x="12.0" y="44" font-size="11" fill="#444444">When2Call dropped -1.85 nats, sft@k4 hit 1.271, and AnyRes cut img@k4 from 1.474 to 1.392</text>
+<circle cx="16" cy="63" r="4" fill="#0072b2"/>
+<text x="26" y="67" fill="#000000">sft@k4 (20 chat/tool)</text>
+<circle cx="161.5" cy="63" r="4" fill="#e69f00"/>
+<text x="171.5" y="67" fill="#000000">img@k4 (9 vision SFT)</text>
+<circle cx="307" cy="63" r="4" fill="#009e73"/>
+<text x="317" y="67" fill="#000000">When2Call (tool/abstain)</text>
+<circle cx="469" cy="63" r="4" fill="#cc79a7"/>
+<text x="479" y="67" fill="#000000">all@k4 (base anchor)</text>
+<text x="12.0" y="91" fill="#444444">Validation Loss (nats)</text>
+<line x1="40.53" x2="684" y1="310.5" y2="310.5" stroke="#00000014" stroke-width="1"/>
+<text x="32.53" y="310.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">0.5</text>
+<line x1="40.53" x2="684" y1="259.5" y2="259.5" stroke="#00000014" stroke-width="1"/>
+<text x="32.53" y="259.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">1</text>
+<line x1="40.53" x2="684" y1="209.5" y2="209.5" stroke="#00000014" stroke-width="1"/>
+<text x="32.53" y="209.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">1.5</text>
+<line x1="40.53" x2="684" y1="159.5" y2="159.5" stroke="#00000014" stroke-width="1"/>
+<text x="32.53" y="159.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">2</text>
+<line x1="40.53" x2="684" y1="109.5" y2="109.5" stroke="#00000014" stroke-width="1"/>
+<text x="32.53" y="109.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">2.5</text>
+<text x="40.53" y="327" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">0</text>
+<text x="186.77" y="327" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">250</text>
+<text x="333.01" y="327" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">500</text>
+<text x="479.26" y="327" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">750</text>
+<text x="625.5" y="327" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">1000</text>
+<text x="684" y="350" text-anchor="end" fill="#444444">Cumulative Stage 4 Steps (524K tok/step)</text>
+<g clip-path="url(#plot)">
+<path d="M40.5 197.9L186.8 225.6L333 228.1L479.3 228.7L598 228.7L633.1 232.2L664.7 232.2" stroke="#0072b2" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M40.5 223.8L186.8 212.6L333 211L479.3 211.6L598 211.9L633.1 220.4L664.7 220.1" stroke="#e69f00" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M40.5 111.4L186.8 284.9L333 292.5L479.3 295.6L598 296.5L633.1 295L664.7 295" stroke="#009e73" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M40.5 174.4L186.8 172.7L333 172.1L479.3 171.9L598 171.9L633.1 172.1L664.7 172.1" stroke="#cc79a7" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<g fill="#0072b2"><circle cx="40.5" cy="197.9" r="3.5"/><circle cx="186.8" cy="225.6" r="3.5"/><circle cx="333.0" cy="228.1" r="3.5"/><circle cx="479.3" cy="228.7" r="3.5"/><circle cx="598.0" cy="228.7" r="3.5"/><circle cx="633.1" cy="232.2" r="3.5"/><circle cx="664.7" cy="232.2" r="3.5"/></g>
+<g fill="#e69f00"><circle cx="40.5" cy="223.8" r="3.5"/><circle cx="186.8" cy="212.6" r="3.5"/><circle cx="333.0" cy="211.0" r="3.5"/><circle cx="479.3" cy="211.6" r="3.5"/><circle cx="598.0" cy="211.9" r="3.5"/><circle cx="633.1" cy="220.4" r="3.5"/><circle cx="664.7" cy="220.1" r="3.5"/></g>
+<g fill="#009e73"><circle cx="40.5" cy="111.4" r="3.5"/><circle cx="186.8" cy="284.9" r="3.5"/><circle cx="333.0" cy="292.5" r="3.5"/><circle cx="479.3" cy="295.6" r="3.5"/><circle cx="598.0" cy="296.5" r="3.5"/><circle cx="633.1" cy="295.0" r="3.5"/><circle cx="664.7" cy="295.0" r="3.5"/></g>
+<g fill="#cc79a7"><circle cx="40.5" cy="174.4" r="3.5"/><circle cx="186.8" cy="172.7" r="3.5"/><circle cx="333.0" cy="172.1" r="3.5"/><circle cx="479.3" cy="171.9" r="3.5"/><circle cx="598.0" cy="171.9" r="3.5"/><circle cx="633.1" cy="172.1" r="3.5"/><circle cx="664.7" cy="172.1" r="3.5"/></g>
+</g>
+<line x1="598.5" x2="598.5" y1="99" y2="309.5" stroke="#444444" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="593.5" text-anchor="end" y="110" fill="#444444" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke">Stage 4b AnyRes (4-tile)</text>
+<circle cx="664.7" cy="172.1" r="3" fill="#cc79a7" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="664.7" cy="220.1" r="3" fill="#e69f00" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="664.7" cy="232.2" r="3" fill="#0072b2" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="664.7" cy="295.0" r="3" fill="#009e73" stroke="#ffffff" stroke-width="1.5"/>
+</svg>

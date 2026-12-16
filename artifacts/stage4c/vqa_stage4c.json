@@ -1,0 +1,32 @@
+{
+  "ckpt": "/content/kestrel_work/M4_108M_stage4c_ocr_vqa/ckpt.pt",
+  "k": 4,
+  "full_splits": true,
+  "timestamp": "2026-12-08 07:57:18 UTC",
+  "vqa": {
+    "docvqa": {
+      "acc": 15.5,
+      "correct": 829,
+      "n": 5349,
+      "secs": 1668.6
+    },
+    "chartqa": {
+      "acc": 37.08,
+      "correct": 927,
+      "n": 2500,
+      "secs": 469.5
+    },
+    "ocrbench": {
+      "acc": 18.8,
+      "correct": 188,
+      "n": 1000,
+      "secs": 360.7
+    },
+    "ai2d": {
+      "acc": 30.12,
+      "correct": 930,
+      "n": 3088,
+      "secs": 403.2
+    }
+  }
+}

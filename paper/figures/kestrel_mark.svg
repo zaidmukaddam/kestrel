@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" fill="none">
+  <!-- Minimal geometric Kestrel hovering-loop mark (4 nested arcs / falcon silhouette) -->
+  <rect x="2" y="2" width="32" height="32" rx="9" fill="#1D1D1F"/>
+  <path d="M10 23.5 C10 15.5, 16.5 10.5, 25.5 11.5 C21.5 14.5, 19.5 18.0, 20.5 23.5" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M13.8 24.5 C15.2 19.2, 19.0 16.4, 25.5 16.6" stroke="#007AFF" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="11.2" cy="13.0" r="1.7" fill="#FFFFFF"/>
+</svg>

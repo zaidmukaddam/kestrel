@@ -1,0 +1,10 @@
+{
+  "run": "v2_145m_20b",
+  "step": 76293,
+  "tokens_seen": 19999752192,
+  "size": 1759389795,
+  "time": "2026-12-13 22:33:58",
+  "sha256": "d98cb150f4ba61cb",
+  "sha256_full": "d98cb150f4ba61cb427ad6f5ad1032cc2db4e08df53b4ae0bf6eb914eda548d5",
+  "verified_commit": "2026-12-13 22:35:07+00:00"
+}

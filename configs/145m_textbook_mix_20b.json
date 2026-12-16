@@ -1,0 +1,9 @@
+{
+  "pretrain": {
+    "cosmopedia": 0.35,
+    "fwedu4": 0.30,
+    "finemath4": 0.15,
+    "code_edu": 0.12,
+    "wikipedia": 0.08
+  }
+}

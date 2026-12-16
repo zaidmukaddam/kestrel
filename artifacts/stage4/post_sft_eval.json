@@ -1,0 +1,77 @@
+{
+  "ckpt": "/workspace/runs/M4_108M_stage4b_anyres/ckpt.pt",
+  "k": 4,
+  "full_splits": true,
+  "timestamp": "2026-12-07 18:07:46 UTC",
+  "vqa": {
+    "docvqa": {
+      "acc": 5.31,
+      "correct": 284,
+      "n": 5349,
+      "secs": 2786.0
+    },
+    "chartqa": {
+      "acc": 15.92,
+      "correct": 398,
+      "n": 2500,
+      "secs": 1035.9
+    },
+    "ocrbench": {
+      "acc": 6.3,
+      "correct": 63,
+      "n": 1000,
+      "secs": 547.8
+    },
+    "ai2d": {
+      "acc": 51.55,
+      "correct": 1592,
+      "n": 3088,
+      "secs": 924.5
+    }
+  },
+  "gsm8k_efforts": {
+    "none": {
+      "acc": 0.68,
+      "correct": 9,
+      "n": 1319,
+      "think_rate": 0.0,
+      "avg_think_toks": 0.0,
+      "avg_total_toks": 192.0,
+      "secs": 47.0
+    },
+    "low": {
+      "acc": 0.61,
+      "correct": 8,
+      "n": 1319,
+      "think_rate": 84.7,
+      "avg_think_toks": 215.7,
+      "avg_total_toks": 427.0,
+      "secs": 139.4
+    },
+    "medium": {
+      "acc": 0.3,
+      "correct": 4,
+      "n": 1319,
+      "think_rate": 94.0,
+      "avg_think_toks": 961.0,
+      "avg_total_toks": 1216.0,
+      "secs": 713.6
+    },
+    "high": {
+      "acc": 0.53,
+      "correct": 7,
+      "n": 1319,
+      "think_rate": 0.0,
+      "avg_think_toks": 0.0,
+      "avg_total_toks": 1278.1,
+      "secs": 748.8
+    }
+  },
+  "when2call": {
+    "decision_acc": 100.0,
+    "tool_name_acc": null,
+    "n": 300,
+    "call_expected": 0,
+    "secs": 137.4
+  }
+}

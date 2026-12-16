@@ -1,0 +1,70 @@
+{
+  "ckpt": "/workspace/kestrel_v2/phase5_ocr_polish/ckpt.pt",
+  "k": 4,
+  "full_splits": true,
+  "timestamp": "2026-12-09 11:18:55 UTC",
+  "vqa": {
+    "docvqa": {
+      "acc": 8.75,
+      "correct": 468,
+      "n": 5349,
+      "secs": 2672.4
+    },
+    "chartqa": {
+      "acc": 11.4,
+      "correct": 285,
+      "n": 2500,
+      "secs": 1417.0
+    },
+    "ocrbench": {
+      "acc": 6.2,
+      "correct": 62,
+      "n": 1000,
+      "secs": 913.6
+    },
+    "ai2d": {
+      "acc": 49.84,
+      "correct": 1539,
+      "n": 3088,
+      "secs": 1366.7
+    }
+  },
+  "gsm8k_efforts": {
+    "none": {
+      "acc": 2.2,
+      "correct": 29,
+      "n": 1319,
+      "think_rate": 0.0,
+      "avg_think_toks": 0.0,
+      "avg_total_toks": 138.7,
+      "secs": 69.3
+    },
+    "low": {
+      "acc": 2.27,
+      "correct": 30,
+      "n": 1319,
+      "think_rate": 27.4,
+      "avg_think_toks": 68.9,
+      "avg_total_toks": 261.7,
+      "secs": 188.0
+    },
+    "medium": {
+      "acc": 1.82,
+      "correct": 24,
+      "n": 1319,
+      "think_rate": 57.2,
+      "avg_think_toks": 500.7,
+      "avg_total_toks": 787.5,
+      "secs": 847.6
+    },
+    "high": {
+      "acc": 1.82,
+      "correct": 24,
+      "n": 1319,
+      "think_rate": 7.3,
+      "avg_think_toks": 25.3,
+      "avg_total_toks": 792.7,
+      "secs": 919.9
+    }
+  }
+}

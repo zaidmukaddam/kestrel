@@ -1,0 +1,55 @@
+{
+  "ckpt": "/workspace/kestrel_v2/phase5_final/ckpt.pt",
+  "gpqa_diamond_gen": {
+    "none": {
+      "acc": 19.7,
+      "correct": 39,
+      "n": 198,
+      "secs": 38.0
+    },
+    "low": {
+      "acc": 12.12,
+      "correct": 24,
+      "n": 198,
+      "secs": 149.1
+    },
+    "medium": {
+      "acc": 18.69,
+      "correct": 37,
+      "n": 198,
+      "secs": 368.7
+    },
+    "high": {
+      "acc": 22.22,
+      "correct": 44,
+      "n": 198,
+      "secs": 545.0
+    }
+  },
+  "math500_gen": {
+    "none": {
+      "acc": 14.0,
+      "correct": 70,
+      "n": 500,
+      "secs": 46.5
+    },
+    "low": {
+      "acc": 13.2,
+      "correct": 66,
+      "n": 500,
+      "secs": 273.4
+    },
+    "medium": {
+      "acc": 16.2,
+      "correct": 81,
+      "n": 500,
+      "secs": 977.8
+    },
+    "high": {
+      "acc": 16.0,
+      "correct": 80,
+      "n": 500,
+      "secs": 968.0
+    }
+  }
+}

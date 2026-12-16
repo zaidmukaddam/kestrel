@@ -1,0 +1,44 @@
+{
+  "ckpt": "/content/kestrel_work/M4_108M_stage5_grpo/ckpt.pt",
+  "k": 4,
+  "full_splits": true,
+  "timestamp": "2026-12-08 11:26:46 UTC",
+  "gsm8k_efforts": {
+    "none": {
+      "acc": 0.76,
+      "correct": 10,
+      "n": 1319,
+      "think_rate": 0.0,
+      "avg_think_toks": 0.0,
+      "avg_total_toks": 191.2,
+      "secs": 37.6
+    },
+    "low": {
+      "acc": 0.15,
+      "correct": 2,
+      "n": 1319,
+      "think_rate": 60.0,
+      "avg_think_toks": 139.0,
+      "avg_total_toks": 294.0,
+      "secs": 85.6
+    },
+    "medium": {
+      "acc": 0.45,
+      "correct": 6,
+      "n": 1319,
+      "think_rate": 12.7,
+      "avg_think_toks": 112.8,
+      "avg_total_toks": 721.9,
+      "secs": 260.2
+    },
+    "high": {
+      "acc": 0.15,
+      "correct": 2,
+      "n": 1319,
+      "think_rate": 0.8,
+      "avg_think_toks": 0.1,
+      "avg_total_toks": 741.5,
+      "secs": 277.0
+    }
+  }
+}

@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kestrel"
+version = "0.1.0"
+description = "Kestrel — open-weights research artifact for recurrent-depth (looped) language and vision-language models"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.12"
+dependencies = [
+    "datasets>=5.2.0",
+    "huggingface-hub>=2.4.0",
+    "numpy>=2.5.5",
+    "pillow>=13.0.0",
+    "pyarrow>=26.0.1",
+    "tokenizers>=0.23.3",
+    "torch>=2.15.0",
+    "transformers>=5.24.0",
+    "zstandard>=0.25.0",
+]
+
+[project.urls]
+Repository = "https://github.com/zaidmukaddam/kestrel"
+Weights = "https://huggingface.co/mukaddamzaid/kestrel"
+
+[project.scripts]
+kestrel-chat = "kestrel.cli.chat:main"
+kestrel-train = "kestrel.training.train:main"
+kestrel-train-fsdp = "kestrel.training.train_fsdp:main"
+kestrel-distill = "kestrel.training.distill:main"
+kestrel-grpo = "kestrel.training.train_grpo:main"
+kestrel-drafter = "kestrel.training.train_drafter:main"
+kestrel-upcycle = "kestrel.training.upcycle:main"
+kestrel-bench = "kestrel.eval.benchmarks:main"
+kestrel-vprep = "kestrel.data.vision_prep:main"
+
+[tool.setuptools.packages.find]
+include = ["kestrel*"]

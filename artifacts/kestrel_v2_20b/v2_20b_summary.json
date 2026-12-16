@@ -1,0 +1,150 @@
+{
+  "run": "v2_145m_20b",
+  "train_secs": 221772.2,
+  "eval_secs": 508.1,
+  "total_secs": 222280.3,
+  "cloze_10B": {
+    "timestamp": "2026-12-13 22:35:14 UTC",
+    "task_counts": {
+      "hellaswag": 10042,
+      "arc_easy": 2376,
+      "arc_challenge": 1172,
+      "winogrande": 1267,
+      "openbookqa": 500,
+      "boolq": 3270,
+      "commonsense_qa": 1221,
+      "mmlu": 14042
+    },
+    "text_models": [
+      {
+        "name": "Kestrel-v2-145M (10B)",
+        "repo": "/workspace/kestrel_v2_20b/runs/v2_145m_20b/milestones/ckpt_10B.pt",
+        "params_m": 146.6,
+        "train_tokens_b": 10.0,
+        "ctx": "4K",
+        "hellaswag": 34.24,
+        "arc_easy": 46.8,
+        "arc_challenge": 26.71,
+        "winogrande": 51.3,
+        "openbookqa": 31.4,
+        "boolq": 61.68,
+        "commonsense_qa": 32.6,
+        "mmlu": 27.28,
+        "avg": 39.0,
+        "secs": 140.4
+      }
+    ],
+    "vlm_peers": {}
+  },
+  "lfm_10B": {
+    "timestamp": "2026-12-13 22:37:42 UTC",
+    "device": "cuda",
+    "full_splits": true,
+    "models": {
+      "Kestrel (ours)": {
+        "mmlu_pro": {
+          "acc": 11.14,
+          "correct": 1340,
+          "n": 12032,
+          "secs": 18.1
+        }
+      }
+    }
+  },
+  "cloze_15B": {
+    "timestamp": "2026-12-13 22:38:04 UTC",
+    "task_counts": {
+      "hellaswag": 10042,
+      "arc_easy": 2376,
+      "arc_challenge": 1172,
+      "winogrande": 1267,
+      "openbookqa": 500,
+      "boolq": 3270,
+      "commonsense_qa": 1221,
+      "mmlu": 14042
+    },
+    "text_models": [
+      {
+        "name": "Kestrel-v2-145M (15B)",
+        "repo": "/workspace/kestrel_v2_20b/runs/v2_145m_20b/milestones/ckpt_15B.pt",
+        "params_m": 146.6,
+        "train_tokens_b": 15.0,
+        "ctx": "4K",
+        "hellaswag": 35.43,
+        "arc_easy": 48.15,
+        "arc_challenge": 27.22,
+        "winogrande": 51.07,
+        "openbookqa": 31.0,
+        "boolq": 55.11,
+        "commonsense_qa": 31.61,
+        "mmlu": 27.61,
+        "avg": 38.4,
+        "secs": 142.0
+      }
+    ],
+    "vlm_peers": {}
+  },
+  "lfm_15B": {
+    "timestamp": "2026-12-13 22:40:30 UTC",
+    "device": "cuda",
+    "full_splits": true,
+    "models": {
+      "Kestrel (ours)": {
+        "mmlu_pro": {
+          "acc": 11.25,
+          "correct": 1353,
+          "n": 12032,
+          "secs": 18.1
+        }
+      }
+    }
+  },
+  "cloze_20B": {
+    "timestamp": "2026-12-13 22:40:52 UTC",
+    "task_counts": {
+      "hellaswag": 10042,
+      "arc_easy": 2376,
+      "arc_challenge": 1172,
+      "winogrande": 1267,
+      "openbookqa": 500,
+      "boolq": 3270,
+      "commonsense_qa": 1221,
+      "mmlu": 14042
+    },
+    "text_models": [
+      {
+        "name": "Kestrel-v2-145M (20B)",
+        "repo": "/workspace/kestrel_v2_20b/runs/v2_145m_20b/ckpt.pt",
+        "params_m": 146.6,
+        "train_tokens_b": 20.0,
+        "ctx": "4K",
+        "hellaswag": 40.29,
+        "arc_easy": 51.18,
+        "arc_challenge": 28.33,
+        "winogrande": 51.62,
+        "openbookqa": 30.6,
+        "boolq": 56.51,
+        "commonsense_qa": 32.35,
+        "mmlu": 28.58,
+        "avg": 39.93,
+        "secs": 141.9
+      }
+    ],
+    "vlm_peers": {}
+  },
+  "lfm_20B": {
+    "timestamp": "2026-12-13 22:43:18 UTC",
+    "device": "cuda",
+    "full_splits": true,
+    "models": {
+      "Kestrel (ours)": {
+        "mmlu_pro": {
+          "acc": 11.45,
+          "correct": 1378,
+          "n": 12032,
+          "secs": 18.2
+        }
+      }
+    }
+  }
+}

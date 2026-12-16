@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" font-family="&#x27;Funnel Sans&#x27;, -apple-system, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="11">
+<rect width="720" height="360" fill="#ffffff"/>
+<defs><clipPath id="plot"><rect x="36.53" y="95" width="671.48" height="217"/></clipPath></defs>
+<text x="12.0" y="27" font-family="&#x27;Funnel Display&#x27;, &#x27;Funnel Sans&#x27;, -apple-system, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#000000">Self-Speculative Decode Speedup (3.94 MB k=1 LoRA + Free N-Gram)</text>
+<text x="12.0" y="44" font-size="11" fill="#444444">1.97x mean speedup (up to 2.75x / 155 tok/s; 3.33 tok/verify) with 100% frozen k=4 weights</text>
+<circle cx="16" cy="63" r="4" fill="#0072b2"/>
+<text x="26" y="67" fill="#000000">Baseline k=4 (30L)</text>
+<circle cx="145" cy="63" r="4" fill="#e69f00"/>
+<text x="155" y="67" fill="#000000">Self-Spec (k=1 LoRA + N-Gram)</text>
+<text x="12.0" y="91" fill="#444444">Throughput (tok/s)</text>
+<line x1="40.53" x2="704" y1="308.5" y2="308.5" stroke="#8A8A8A" stroke-width="1"/>
+<text x="32.53" y="308.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">0</text>
+<line x1="40.53" x2="704" y1="248.5" y2="248.5" stroke="#00000014" stroke-width="1"/>
+<text x="32.53" y="248.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">50</text>
+<line x1="40.53" x2="704" y1="189.5" y2="189.5" stroke="#00000014" stroke-width="1"/>
+<text x="32.53" y="189.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">100</text>
+<line x1="40.53" x2="704" y1="129.5" y2="129.5" stroke="#00000014" stroke-width="1"/>
+<text x="32.53" y="129.5" text-anchor="end" dominant-baseline="central" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" fill="#444444">150</text>
+<text y="328" text-anchor="middle" font-size="11" fill="#444444"><tspan x="106.87" dy="0">Math CoT (1.39x)</tspan></text>
+<text y="328" text-anchor="middle" font-size="11" fill="#444444"><tspan x="239.57" dy="0">Python Code (1.98x)</tspan></text>
+<text y="328" text-anchor="middle" font-size="11" fill="#444444"><tspan x="372.26" dy="0">Tool JSON (2.21x)</tspan></text>
+<text y="328" text-anchor="middle" font-size="11" fill="#444444"><tspan x="504.96" dy="0">Extract (2.75x)</tspan></text>
+<text y="328" text-anchor="middle" font-size="11" fill="#444444"><tspan x="637.65" dy="0">Mean (1.97x)</tspan></text>
+<text x="704" y="350" text-anchor="end" fill="#444444">Decode Workload (96 Tokens, Blackwell BF16)</text>
+<g clip-path="url(#plot)">
+<path d="M66.87 308L66.87 237.6Q66.87 235.6 68.87 235.6L103.37 235.6Q105.37 235.6 105.37 237.6L105.37 308Z" fill="#0072b2"/>
+<path d="M199.57 308L199.57 239.17Q199.57 237.17 201.57 237.17L236.07 237.17Q238.07 237.17 238.07 239.17L238.07 308Z" fill="#0072b2"/>
+<path d="M332.26 308L332.26 238.27Q332.26 236.27 334.26 236.27L368.76 236.27Q370.76 236.27 370.76 238.27L370.76 308Z" fill="#0072b2"/>
+<path d="M464.96 308L464.96 242.44Q464.96 240.44 466.96 240.44L501.46 240.44Q503.46 240.44 503.46 242.44L503.46 308Z" fill="#0072b2"/>
+<path d="M597.65 308L597.65 239.42Q597.65 237.42 599.65 237.42L634.15 237.42Q636.15 237.42 636.15 239.42L636.15 308Z" fill="#0072b2"/>
+<path d="M106.87 308L106.87 209.58Q106.87 207.58 108.87 207.58L143.37 207.58Q145.37 207.58 145.37 209.58L145.37 308Z" fill="#e69f00"/>
+<path d="M239.57 308L239.57 169.97Q239.57 167.97 241.57 167.97L276.07 167.97Q278.07 167.97 278.07 169.97L278.07 308Z" fill="#e69f00"/>
+<path d="M372.26 308L372.26 151.83Q372.26 149.83 374.26 149.83L408.76 149.83Q410.76 149.83 410.76 151.83L410.76 308Z" fill="#e69f00"/>
+<path d="M504.96 308L504.96 124.37Q504.96 122.37 506.96 122.37L541.46 122.37Q543.46 122.37 543.46 124.37L543.46 308Z" fill="#e69f00"/>
+<path d="M637.65 308L637.65 171.15Q637.65 169.15 639.65 169.15L674.15 169.15Q676.15 169.15 676.15 171.15L676.15 308Z" fill="#e69f00"/>
+</g>
+<text x="86.12" y="229.6" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">61</text>
+<text x="218.82" y="231.17" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">59</text>
+<text x="351.51" y="230.27" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">60</text>
+<text x="484.21" y="234.44" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">57</text>
+<text x="616.9" y="231.42" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">59</text>
+<text x="126.12" y="201.58" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">84</text>
+<text x="258.82" y="161.97" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">117</text>
+<text x="391.51" y="143.83" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">132</text>
+<text x="524.21" y="116.37" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">155</text>
+<text x="656.9" y="163.15" text-anchor="middle" font-family="&#x27;Martian Mono&#x27;, &#x27;SF Mono&#x27;, Menlo, Consolas, monospace" font-stretch="87.5%" font-size="9.5" font-weight="400" fill="#000000">116</text>
+<g>
+</g>
+</svg>
